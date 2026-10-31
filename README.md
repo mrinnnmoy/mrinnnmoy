@@ -4,45 +4,41 @@
 
 🔭 **About Me:**
 
-- 👨‍💻 Building Production-grade Web3 systems across multiple chains.
-- 🛠️ Skilled in **C++, JavaScript, TypeScript, Solidity & Rust**.
-- 📝 Blockchain enthusiast writing blogs on [Hashnode](https://mrinmoy.hashnode.dev).
-- 💡 Exploring **Zero-knowledge Proofs** & **Decentralized Financial** systems.
+- 👨‍💻 Web3 developer building smart contracts and dApps on Solana and Ethereum.
+- 🛠️ Skilled in **JavaScript, TypeScript, Solidity, Rust & C++**.
+- 📝 Blockchain enthusiast writing tech articles on [Hashnode](https://mrinnnmoy.hashnode.dev).
+- 💡 Exploring **Zero-knowledge Proofs** & **Decentralized Finance** systems.
 
 ---
 
 🚀 **Project Highlights:**
 
-- [Dev-Portfolio](https://github.com/mrinnnmoy/dev-portfolio) : Personal developer portfolio showcasing projects, skills, open-source contributions and blog.
+- [TrustFund](https://github.com/mrinnnmoy/TrustFund) : Solana donation platform where anyone can create a campaign, accept SOL contributions & withdraw as the campaign owner. All on-chain via Anchor.
 
-- [Standup.dev](https://github.com/mrinnnmoy/Standup-dev) : Freemium team coordination hub. Async daily standups with automated email digests, live team boards & a prioritized GitHub PR review queue.
+- [Kosmos](https://github.com/mrinnnmoy/Kosmos) : NFT-based event ticketing & management dapp on Ethereum. Events are minted as NFTs and tickets are bought with web3 wallets.
 
-- [TrustFund](https://github.com/mrinnnmoy/TrustFund) : Solana based donation platform where anyone can create a campaign, accept SOL contributions & withdraw as the campaign owner. All on-chain via Anchor.
+- [Aucto](https://github.com/mrinnnmoy/aucto) : Auctions, reimagined. A sealed-bid auction on Solana where everyone's bid stays hidden until the end, so nobody can copy or beat your price at the last second.
 
-- [Kosmos](https://github.com/mrinnnmoy/Kosmos) : NFT based event ticketing & management dapp on Solana using compressed NFTs for tickets, Solana Pay QR entry, PDA-based ownership verification.
+- [Kyro](https://github.com/mrinnnmoy/kyro) : Trade at your terms. A limit order and DCA keeper on Solana. Set a rule once, like "_buy when the price drops to X_" or "_buy a little every day_" and a bot carries it out while a smart contract keeps your funds safe.
 
-- [ZK-Voting](https://github.com/mrinnnmoy/ZK-Voting) : Anonymous on-chain governance voting system on Ethereum. ZK circuits (Circom) prove voter eligibility without revealing identity, with Merkle tree eligibility and nullifier-based anti-double-vote.
+- [Ark](https://github.com/mrinnnmoy/ark) : Protect liquidity, price risk. An adaptive fee hook for Uniswap v4 on Ethereum that raises fees when the market is risky, so liquidity providers lose less to trading bots.
 
-- [gRPC-ZK-Auth](https://github.com/mrinnnmoy/gRPC-ZK-Auth) : Chaum-Pedersen Zero-Knowledge Proof authentication over gRPC — a Rust server that registers and authenticates users using cryptographic proofs instead of passwords, with a Protobuf schema and full test suite.
-
-- [SolMate](https://github.com/mrinnnmoy/SolMate) : AI-powered VS Code extension for Solana & Anchor development with context-aware completions for Anchor macros, command palette for PDA scaffolding & inline explanations for Solana runtime errors.
-
-- [Ardana](https://github.com/mrinnnmoy/Ardana) : AI-powered on-chain DeFi investment platform. Multi-chain (Solana + Ethereum), AI agent reads live protocol data & suggests strategies, cross-chain via Wormhole, real-time oracle feeds, full DevOps stack.
+- [LearningCS 📚](https://github.com/mrinnnmoy/learningCS) : Weekly notes on Web Dev and Web3 (Solana, Ethereum, Rust, security, DeFi), with interview prep.
 
 ---
 
-🌟 **Achievements:**
+🌟 **Achievements & Experience:**
 
-- 🏆 Hackathon enthusiast with notable project wins.
-- ✍️ Published articles on Ethereum scaling solutions and zkEVM Validium.
+- 🏆 Hackathon enthusiast and Superteam Earn bounty winner for Solana Twitter threads.
+- ✍️ Writing tech articles and building in public on Hashnode and Twitter.
 - 🌐 Actively contributing to open-source blockchain initiatives.
 
 ---
 
 💬 **Let's Connect:**
 
-- 📫 Reach me at: **mrinmoy202000@gmail.com**
-- 🌐 [Twitter](https://twitter.com/mrinnnmoy) • [LinkedIn](https://linkedin.com/in/mrinnnmoy) • [GitHub](https://github.com/mrinnnmoy) • [Hashnode](https://mrinmoy.hashnode.dev)
+- 📫 Reach me at: **mrinnnmoy202000@gmail.com**
+- 🌐 [Portfolio](https://mrinmoy.live) • [Twitter](https://twitter.com/mrinnnmoy) • [LinkedIn](https://linkedin.com/in/mrinnnmoy) • [GitHub](https://github.com/mrinnnmoy) • [Hashnode](https://mrinnnmoy.hashnode.dev)
 
 ---
 
